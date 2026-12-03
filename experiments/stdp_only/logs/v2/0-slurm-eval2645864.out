@@ -1,0 +1,186 @@
+==========================================
+STDP-ONLY OPTUNA HYPERPARAMETER SEARCH
+==========================================
+Job ID:       2645864
+Job name:     stdp-only-hypersearch-v2
+Node:         gypsum-gpu002
+CPUs:         6
+GPU:          0
+Start time:   Thu Dec  3 06:19:39 AM UTC 2026
+Project:      /home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project
+Experiments:  /home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_only
+Python:       /home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project/.venv/bin/python
+==========================================
+
+[Optuna trial 0] {'hidden': 192, 'max-p': 0.27876270072767073, 'gamma': 0.5134257267821016, 'pop': 5, 'fan-in': 10, 'inh': 0.3538638760746766, 'hid-rate': 0.14769170380615385, 'out-rate': 0.07478637908678906, 'lr': 0.42238338828692334, 'lr-hidden': 0.003237104004331431, 'a-minus': -0.5, 'batch-size': 32}
+[Optuna trial 0] val_f1=0.26505
+
+[Optuna trial 1] {'hidden': 96, 'max-p': 0.3891981182288272, 'gamma': 0.665913793548433, 'pop': 6, 'fan-in': 11, 'inh': 0.5346731949163811, 'hid-rate': 0.10332282128130994, 'out-rate': 0.07779547060561773, 'lr': 0.2631353733322356, 'lr-hidden': 0.002955955508891617, 'a-minus': -0.75, 'batch-size': 64}
+[Optuna trial 1] val_f1=0.21769
+
+[Optuna trial 2] {'hidden': 128, 'max-p': 0.2905175503376094, 'gamma': 0.6131756534814041, 'pop': 8, 'fan-in': 12, 'inh': 0.40110200553060193, 'hid-rate': 0.10487435421505334, 'out-rate': 0.02924947160634366, 'lr': 0.2587008937105403, 'lr-hidden': 0.0034649848871713446, 'a-minus': -1.0, 'batch-size': 32}
+[Optuna trial 2] val_f1=0.27319
+
+[Optuna trial 3] {'hidden': 224, 'max-p': 0.4213770577849173, 'gamma': 0.6725340032332325, 'pop': 3, 'fan-in': 6, 'inh': 0.35021332661482096, 'hid-rate': 0.11175609189513559, 'out-rate': 0.09003654734361399, 'lr': 0.4613970054195258, 'lr-hidden': 0.007426724404498238, 'a-minus': -1.0, 'batch-size': 32}
+[Optuna trial 3] val_f1=0.23238
+
+[Optuna trial 4] {'hidden': 96, 'max-p': 0.40760563087116286, 'gamma': 0.4478562583061936, 'pop': 8, 'fan-in': 9, 'inh': 0.5340498149139729, 'hid-rate': 0.031935504803402015, 'out-rate': 0.0675545503556034, 'lr': 0.5301444710461436, 'lr-hidden': 0.0016099458359397395, 'a-minus': -0.5, 'batch-size': 64}
+[Optuna trial 4] val_f1=0.16484
+
+[Optuna trial 5] {'hidden': 224, 'max-p': 0.3108289050074293, 'gamma': 0.4217957318995203, 'pop': 3, 'fan-in': 6, 'inh': 0.5229752982708173, 'hid-rate': 0.1494430178440821, 'out-rate': 0.04847318925739677, 'lr': 0.9819685504989635, 'lr-hidden': 0.0059120889716982455, 'a-minus': -0.25, 'batch-size': 64}
+[Optuna trial 5] val_f1=0.19673
+
+[Optuna trial 6] {'hidden': 64, 'max-p': 0.20890272779883634, 'gamma': 0.5609903032341541, 'pop': 6, 'fan-in': 11, 'inh': 0.431954406878028, 'hid-rate': 0.13253429850294057, 'out-rate': 0.05078702490206089, 'lr': 0.25831555352622837, 'lr-hidden': 0.0028900740425339974, 'a-minus': -0.5, 'batch-size': 16}
+[Optuna trial 6] val_f1=0.24482
+
+[Optuna trial 7] {'hidden': 256, 'max-p': 0.5574037090477244, 'gamma': 0.5038179305981623, 'pop': 3, 'fan-in': 8, 'inh': 0.6411468235964023, 'hid-rate': 0.14803570618940678, 'out-rate': 0.04060336513232665, 'lr': 0.5423105374810117, 'lr-hidden': 0.011217354980526924, 'a-minus': -0.5, 'batch-size': 32}
+[Optuna trial 7] val_f1=0.30879
+
+[Optuna trial 8] {'hidden': 128, 'max-p': 0.24204428679589246, 'gamma': 0.6253182452593674, 'pop': 5, 'fan-in': 3, 'inh': 0.27811646528840767, 'hid-rate': 0.14131010881825767, 'out-rate': 0.06552029851441563, 'lr': 0.39364680343716085, 'lr-hidden': 0.009557843531465328, 'a-minus': -1.0, 'batch-size': 32}
+[Optuna trial 8] val_f1=0.28479
+
+[Optuna trial 9] {'hidden': 128, 'max-p': 0.44936765940735734, 'gamma': 0.4556960858038579, 'pop': 6, 'fan-in': 11, 'inh': 0.5177867609412438, 'hid-rate': 0.08283934519984909, 'out-rate': 0.055057150750177974, 'lr': 0.9894935542438423, 'lr-hidden': 0.005443988641436973, 'a-minus': -0.75, 'batch-size': 16}
+[Optuna trial 9] val_f1=0.27244
+
+[Optuna trial 10] {'hidden': 256, 'max-p': 0.38441243279825665, 'gamma': 0.7037449394342599, 'pop': 8, 'fan-in': 4, 'inh': 0.6067297364849985, 'hid-rate': 0.14831457116729185, 'out-rate': 0.06623709696264496, 'lr': 0.9144764385713711, 'lr-hidden': 0.019413569630781637, 'a-minus': -0.5, 'batch-size': 32}
+[Optuna trial 10] val_f1=0.37114
+
+[Optuna trial 11] {'hidden': 224, 'max-p': 0.5474539221938157, 'gamma': 0.5136518184162377, 'pop': 3, 'fan-in': 7, 'inh': 0.6699274265088896, 'hid-rate': 0.13014137411525784, 'out-rate': 0.04218067739545869, 'lr': 0.651383733248212, 'lr-hidden': 0.007267208348336973, 'a-minus': -0.5, 'batch-size': 32}
+[Optuna trial 11] val_f1=0.25430
+
+[Optuna trial 12] {'hidden': 256, 'max-p': 0.4351740507498528, 'gamma': 0.8254550278166839, 'pop': 8, 'fan-in': 7, 'inh': 0.5000076864599035, 'hid-rate': 0.14598039134207583, 'out-rate': 0.07356011812104697, 'lr': 1.3724946434395497, 'lr-hidden': 0.013195648602869522, 'a-minus': -0.5, 'batch-size': 32}
+[Optuna trial 12] val_f1=0.27373
+
+[Optuna trial 13] {'hidden': 192, 'max-p': 0.5029266310848901, 'gamma': 0.7448756813138507, 'pop': 1, 'fan-in': 7, 'inh': 0.6302574586998572, 'hid-rate': 0.14160895975756785, 'out-rate': 0.05619793348528414, 'lr': 1.0524429863853466, 'lr-hidden': 0.009343146461653708, 'a-minus': -0.5, 'batch-size': 32}
+[Optuna trial 13] val_f1=0.24663
+
+[Optuna trial 14] {'hidden': 256, 'max-p': 0.4325971865933656, 'gamma': 0.6025981588372681, 'pop': 8, 'fan-in': 4, 'inh': 0.589169935390706, 'hid-rate': 0.14834423067162997, 'out-rate': 0.07093755725122043, 'lr': 0.487827688421796, 'lr-hidden': 0.018154731839775663, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 14] val_f1=0.45879
+
+[Optuna trial 15] {'hidden': 192, 'max-p': 0.5040052157142094, 'gamma': 0.7090109793807864, 'pop': 8, 'fan-in': 5, 'inh': 0.6681327449241141, 'hid-rate': 0.12652031023898094, 'out-rate': 0.0645102035242088, 'lr': 1.3624891336639275, 'lr-hidden': 0.016099423295799473, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 15] val_f1=0.34752
+
+[Optuna trial 16] {'hidden': 256, 'max-p': 0.33350959792459134, 'gamma': 0.5495474459644921, 'pop': 7, 'fan-in': 3, 'inh': 0.45605045679963474, 'hid-rate': 0.13761633683503813, 'out-rate': 0.052787407090918934, 'lr': 0.9426262384465379, 'lr-hidden': 0.018772251102055732, 'a-minus': -0.25, 'batch-size': 32}
+[Optuna trial 16] val_f1=0.19996
+
+[Optuna trial 17] {'hidden': 256, 'max-p': 0.45345421759489724, 'gamma': 0.5692401029283639, 'pop': 8, 'fan-in': 4, 'inh': 0.5444659753832298, 'hid-rate': 0.14145020673103834, 'out-rate': 0.07372458114787771, 'lr': 0.37877421719058685, 'lr-hidden': 0.014637830374885284, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 17] val_f1=0.43986
+
+[Optuna trial 18] {'hidden': 256, 'max-p': 0.4298793622007639, 'gamma': 0.7313958450123403, 'pop': 8, 'fan-in': 3, 'inh': 0.5899675297131219, 'hid-rate': 0.1336639728855578, 'out-rate': 0.08083084475658436, 'lr': 0.3191343708023187, 'lr-hidden': 0.011239606272562404, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 18] val_f1=0.50803
+
+[Optuna trial 19] {'hidden': 192, 'max-p': 0.4652219531888753, 'gamma': 0.7376586259395793, 'pop': 7, 'fan-in': 3, 'inh': 0.5639023795698015, 'hid-rate': 0.14327692560837574, 'out-rate': 0.05745097158116888, 'lr': 0.6623975656892104, 'lr-hidden': 0.005101349905807443, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 19] val_f1=0.42243
+
+[Optuna trial 20] {'hidden': 256, 'max-p': 0.4424612600176825, 'gamma': 0.5757989095776861, 'pop': 8, 'fan-in': 4, 'inh': 0.6832193210000007, 'hid-rate': 0.12400341628794312, 'out-rate': 0.08793075497403827, 'lr': 1.2279101456911357, 'lr-hidden': 0.013039418349993358, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 20] val_f1=0.32786
+
+[Optuna trial 21] {'hidden': 256, 'max-p': 0.44629398963335976, 'gamma': 0.6169418847730986, 'pop': 6, 'fan-in': 5, 'inh': 0.4993276988013815, 'hid-rate': 0.1354245549823977, 'out-rate': 0.0774368202706804, 'lr': 0.5947600160718367, 'lr-hidden': 0.017911896617968763, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 21] val_f1=0.32118
+
+[Optuna trial 22] {'hidden': 224, 'max-p': 0.5712937624766539, 'gamma': 0.7607521744855772, 'pop': 8, 'fan-in': 5, 'inh': 0.6899866797607991, 'hid-rate': 0.14962598995966653, 'out-rate': 0.07658231937988336, 'lr': 0.2758020390558373, 'lr-hidden': 0.008763328510035119, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 22] val_f1=0.51590
+
+[Optuna trial 23] {'hidden': 192, 'max-p': 0.4517620922738963, 'gamma': 0.8859882572955823, 'pop': 8, 'fan-in': 5, 'inh': 0.5106325515472321, 'hid-rate': 0.13477434123062376, 'out-rate': 0.08344068451303092, 'lr': 0.23105747349430278, 'lr-hidden': 0.009757558916989607, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 23] val_f1=0.46395
+
+[Optuna trial 24] {'hidden': 256, 'max-p': 0.40854137641631716, 'gamma': 0.7445641443017122, 'pop': 8, 'fan-in': 3, 'inh': 0.47770144569906015, 'hid-rate': 0.13389139749160064, 'out-rate': 0.08374298395198178, 'lr': 0.15131067438574677, 'lr-hidden': 0.01715443187438373, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 24] val_f1=0.38382
+
+[Optuna trial 25] {'hidden': 192, 'max-p': 0.4435948503158308, 'gamma': 0.8627289724573848, 'pop': 8, 'fan-in': 4, 'inh': 0.5996922162551418, 'hid-rate': 0.14266880634504983, 'out-rate': 0.08696999169172699, 'lr': 0.23908721153751727, 'lr-hidden': 0.009997333840925141, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 25] val_f1=0.46585
+
+[Optuna trial 26] {'hidden': 160, 'max-p': 0.560750485105591, 'gamma': 0.7833718441097408, 'pop': 7, 'fan-in': 4, 'inh': 0.6078537965575717, 'hid-rate': 0.1355007046884611, 'out-rate': 0.07965443197830045, 'lr': 0.2421594175407477, 'lr-hidden': 0.005827139020053277, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 26] val_f1=0.41878
+
+[Optuna trial 27] {'hidden': 256, 'max-p': 0.48801499121836445, 'gamma': 0.6808792410927743, 'pop': 8, 'fan-in': 3, 'inh': 0.6896813097496258, 'hid-rate': 0.11657899296050706, 'out-rate': 0.06252843340566712, 'lr': 0.39560748770941356, 'lr-hidden': 0.011106066644116806, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 27] val_f1=0.47951
+
+[Optuna trial 28] {'hidden': 160, 'max-p': 0.5373186959212268, 'gamma': 0.7050409795319377, 'pop': 8, 'fan-in': 3, 'inh': 0.6969085718039176, 'hid-rate': 0.14842893683190528, 'out-rate': 0.05721262909018113, 'lr': 0.15581590056213912, 'lr-hidden': 0.0077155608583821846, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 28] val_f1=0.36728
+
+[Optuna trial 29] {'hidden': 224, 'max-p': 0.5768103823176318, 'gamma': 0.7574226842668184, 'pop': 8, 'fan-in': 4, 'inh': 0.6318083742623323, 'hid-rate': 0.11790389756581571, 'out-rate': 0.08638471746110038, 'lr': 0.5400097912339207, 'lr-hidden': 0.008041721166798282, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 29] val_f1=0.54991
+
+[Optuna trial 30] {'hidden': 224, 'max-p': 0.5553051428180623, 'gamma': 0.7173396254061466, 'pop': 7, 'fan-in': 5, 'inh': 0.5685124970190943, 'hid-rate': 0.11691584090971507, 'out-rate': 0.09163461098351379, 'lr': 0.729412705780127, 'lr-hidden': 0.011995270274846578, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 30] val_f1=0.33490
+
+[Optuna trial 31] {'hidden': 256, 'max-p': 0.4713403891286453, 'gamma': 0.7836068365527317, 'pop': 8, 'fan-in': 4, 'inh': 0.6064108585014106, 'hid-rate': 0.12010492948325073, 'out-rate': 0.08341473044015804, 'lr': 0.4652870334845432, 'lr-hidden': 0.007939530916868881, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 31] val_f1=0.45836
+
+[Optuna trial 32] {'hidden': 224, 'max-p': 0.5459768192722916, 'gamma': 0.6016481555566857, 'pop': 8, 'fan-in': 4, 'inh': 0.6346004901675851, 'hid-rate': 0.13370806672778116, 'out-rate': 0.06859271414088547, 'lr': 0.26350501135141435, 'lr-hidden': 0.011419730799160617, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 32] val_f1=0.47921
+
+[Optuna trial 33] {'hidden': 256, 'max-p': 0.5049792070158486, 'gamma': 0.643850880148204, 'pop': 7, 'fan-in': 4, 'inh': 0.6087774299414543, 'hid-rate': 0.10450562039270879, 'out-rate': 0.07182005849582862, 'lr': 0.4849948427625705, 'lr-hidden': 0.011417392451243229, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 33] val_f1=0.38082
+
+[Optuna trial 34] {'hidden': 256, 'max-p': 0.41476612022233683, 'gamma': 0.5519923364345097, 'pop': 8, 'fan-in': 4, 'inh': 0.6748531707200999, 'hid-rate': 0.13367945634548928, 'out-rate': 0.06421556750500836, 'lr': 0.34261410652034496, 'lr-hidden': 0.01166971905257796, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 34] val_f1=0.47912
+
+[Optuna trial 35] {'hidden': 256, 'max-p': 0.445067484396382, 'gamma': 0.807536634948544, 'pop': 7, 'fan-in': 3, 'inh': 0.593311178393524, 'hid-rate': 0.1471992134192318, 'out-rate': 0.0697211868686653, 'lr': 0.3394908147308166, 'lr-hidden': 0.012343117942395053, 'a-minus': -0.75, 'batch-size': 64}
+[Optuna trial 35] val_f1=0.39759
+
+[Optuna trial 36] {'hidden': 256, 'max-p': 0.5314499622843364, 'gamma': 0.7794819224164323, 'pop': 7, 'fan-in': 4, 'inh': 0.5777108356346689, 'hid-rate': 0.14854101654748977, 'out-rate': 0.0860256398990027, 'lr': 0.44883365774012773, 'lr-hidden': 0.013148166584602838, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 36] val_f1=0.36754
+
+[Optuna trial 37] {'hidden': 224, 'max-p': 0.5381701846462379, 'gamma': 0.7699498371478776, 'pop': 7, 'fan-in': 3, 'inh': 0.6772398029935992, 'hid-rate': 0.12481652208449123, 'out-rate': 0.07956372689623105, 'lr': 0.5276866202960525, 'lr-hidden': 0.007821248036827178, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 37] val_f1=0.39766
+
+[Optuna trial 38] {'hidden': 224, 'max-p': 0.46332923157139405, 'gamma': 0.7538425290880297, 'pop': 7, 'fan-in': 6, 'inh': 0.6199052784560114, 'hid-rate': 0.14626533608108006, 'out-rate': 0.059317685915138335, 'lr': 0.3286756748918072, 'lr-hidden': 0.010754284728163694, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 38] val_f1=0.33084
+
+[Optuna trial 39] {'hidden': 256, 'max-p': 0.4681713563241508, 'gamma': 0.7422215952695873, 'pop': 8, 'fan-in': 5, 'inh': 0.5288362494960172, 'hid-rate': 0.1353156690992226, 'out-rate': 0.09672417800328466, 'lr': 0.2625789325956607, 'lr-hidden': 0.009047859910888223, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 39] val_f1=0.49472
+
+[Optuna trial 40] {'hidden': 192, 'max-p': 0.5225113060937077, 'gamma': 0.6714251604659487, 'pop': 7, 'fan-in': 4, 'inh': 0.6649461258903799, 'hid-rate': 0.14394560177572552, 'out-rate': 0.07773552037406914, 'lr': 0.27773164933700173, 'lr-hidden': 0.007882919659229905, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 40] val_f1=0.36326
+
+[Optuna trial 41] {'hidden': 224, 'max-p': 0.5037497322393563, 'gamma': 0.729103273531319, 'pop': 7, 'fan-in': 4, 'inh': 0.6962944679392817, 'hid-rate': 0.12467106597137821, 'out-rate': 0.07946751637863769, 'lr': 0.19127304383947727, 'lr-hidden': 0.006879630444890707, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 41] val_f1=0.41516
+
+[Optuna trial 42] {'hidden': 256, 'max-p': 0.3822127524776675, 'gamma': 0.7568057182299527, 'pop': 8, 'fan-in': 4, 'inh': 0.5083287707462267, 'hid-rate': 0.1366286833856355, 'out-rate': 0.09328224866228238, 'lr': 0.26825265109488694, 'lr-hidden': 0.007484638381089586, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 42] val_f1=0.50342
+
+[Optuna trial 43] {'hidden': 256, 'max-p': 0.38789739430319564, 'gamma': 0.7679901485963703, 'pop': 7, 'fan-in': 4, 'inh': 0.4941852568211206, 'hid-rate': 0.13424260465519577, 'out-rate': 0.0994961151770404, 'lr': 0.3473731545891501, 'lr-hidden': 0.0050602435846343295, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 43] val_f1=0.48899
+
+[Optuna trial 44] {'hidden': 256, 'max-p': 0.5087852909090035, 'gamma': 0.7617928779558172, 'pop': 8, 'fan-in': 5, 'inh': 0.600756326818902, 'hid-rate': 0.14100229282980276, 'out-rate': 0.06418428497606125, 'lr': 0.27580839366121357, 'lr-hidden': 0.007856308827810623, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 44] val_f1=0.46106
+
+[Optuna trial 45] {'hidden': 224, 'max-p': 0.5485686513495062, 'gamma': 0.8045735952918676, 'pop': 8, 'fan-in': 3, 'inh': 0.6562368747284554, 'hid-rate': 0.13609858528921362, 'out-rate': 0.07398016656827094, 'lr': 0.25650840725221197, 'lr-hidden': 0.01033105546165506, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 45] val_f1=0.53557
+
+[Optuna trial 46] {'hidden': 256, 'max-p': 0.5467054920097949, 'gamma': 0.7752629688579584, 'pop': 7, 'fan-in': 4, 'inh': 0.6937851345215011, 'hid-rate': 0.13928406439012897, 'out-rate': 0.07709088802657238, 'lr': 0.29146113025220866, 'lr-hidden': 0.009704569158264226, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 46] val_f1=0.47277
+
+[Optuna trial 47] {'hidden': 224, 'max-p': 0.5640198873335001, 'gamma': 0.7499519221379571, 'pop': 7, 'fan-in': 4, 'inh': 0.5619035461225075, 'hid-rate': 0.14004162497220735, 'out-rate': 0.07898734558997222, 'lr': 0.16445634811526974, 'lr-hidden': 0.018263945163943425, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 47] val_f1=0.40068
+
+[Optuna trial 48] {'hidden': 192, 'max-p': 0.5298146603787767, 'gamma': 0.7025380603917846, 'pop': 8, 'fan-in': 5, 'inh': 0.6870560908898516, 'hid-rate': 0.1282677441472069, 'out-rate': 0.07167561574049557, 'lr': 0.4037688496618801, 'lr-hidden': 0.00801175067277763, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 48] val_f1=0.50862
+
+[Optuna trial 49] {'hidden': 192, 'max-p': 0.5000471528533336, 'gamma': 0.7600654215323032, 'pop': 7, 'fan-in': 5, 'inh': 0.6354600453058861, 'hid-rate': 0.13711015225951073, 'out-rate': 0.08236590485727426, 'lr': 0.215586511705609, 'lr-hidden': 0.010232281088361394, 'a-minus': -0.75, 'batch-size': 32}
+[Optuna trial 49] val_f1=0.39221
+
+Study: pamap2-stdp-v2
+Completed trials: 50
+Best value: 0.5499149442307281
+Best parameters: {
+  "hidden": 224,
+  "max-p": 0.5768103823176318,
+  "gamma": 0.7574226842668184,
+  "pop": 8,
+  "fan-in": 4,
+  "inh": 0.6318083742623323,
+  "hid-rate": 0.11790389756581571,
+  "out-rate": 0.08638471746110038,
+  "lr": 0.5400097912339207,
+  "lr-hidden": 0.008041721166798282,
+  "a-minus": -0.75,
+  "batch-size": 32
+}
+Best trial: 29
+==========================================
+Job completed: Thu Dec  3 01:07:18 PM UTC 2026
+Exit code: 0
+==========================================

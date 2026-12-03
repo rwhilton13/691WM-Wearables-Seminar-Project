@@ -1,0 +1,34 @@
+Loading PAMAP2 (3-axis acc -> 5 bands each) ...
+  subject 101: 328 windows, class counts [53, 45, 42, 43, 29, 26, 44, 46]
+  subject 102: 356 windows, class counts [45, 43, 50, 64, 32, 27, 39, 56]
+  subject 103: 330 windows, class counts [43, 56, 39, 56, 17, 26, 39, 54]
+  subject 104: 348 windows, class counts [45, 49, 48, 62, 30, 26, 39, 49]
+  subject 105: 364 windows, class counts [46, 52, 43, 62, 26, 22, 48, 65]
+  subject 106: 343 windows, class counts [46, 44, 47, 50, 23, 18, 41, 74]
+  subject 107: 340 windows, class counts [50, 23, 50, 66, 32, 20, 41, 58]
+train (1726, 320, 15) val (343, 320, 15) test (340, 320, 15) -> /home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_only/training_runs/20261203_084108_optuna_pamap2-stdp-v2_00018
+mean input spike prob per channel: [0.1589999943971634, 0.10300000011920929, 0.08699999749660492, 0.0820000022649765, 0.07699999958276749, 0.26100000739097595, 0.10499999672174454, 0.09000000357627869, 0.08299999684095383, 0.07199999690055847, 0.2809999883174896, 0.10599999874830246, 0.09099999815225601, 0.08299999684095383, 0.07900000363588333]
+[reference, non-spiking LogReg on window mean/std rates] val F1 0.652  test F1 0.854
+calibrated init rates/step: hidden 0.125 output 0.086
+epoch  0 | untrained  val F1 0.111  test F1 0.132
+epoch  1 | train F1 0.358 acc 0.423 out_rate 0.024 | STDP-epoch val F1 0.326 acc 0.379 | test F1 0.366 | w_out mean 0.088 | 22s *
+epoch  2 | train F1 0.478 acc 0.523 out_rate 0.025 | STDP-epoch val F1 0.443 acc 0.490 | test F1 0.427 | w_out mean 0.088 | 45s *
+epoch  3 | train F1 0.364 acc 0.423 out_rate 0.024 | STDP-epoch val F1 0.351 acc 0.391 | test F1 0.392 | w_out mean 0.088 | 67s 
+epoch  4 | train F1 0.449 acc 0.507 out_rate 0.025 | STDP-epoch val F1 0.450 acc 0.513 | test F1 0.404 | w_out mean 0.088 | 89s *
+epoch  5 | train F1 0.372 acc 0.427 out_rate 0.023 | STDP-epoch val F1 0.384 acc 0.440 | test F1 0.418 | w_out mean 0.088 | 112s 
+epoch  6 | train F1 0.340 acc 0.363 out_rate 0.023 | STDP-epoch val F1 0.374 acc 0.399 | test F1 0.371 | w_out mean 0.088 | 134s 
+epoch  7 | train F1 0.383 acc 0.440 out_rate 0.024 | STDP-epoch val F1 0.347 acc 0.399 | test F1 0.408 | w_out mean 0.088 | 157s 
+epoch  8 | train F1 0.507 acc 0.550 out_rate 0.025 | STDP-epoch val F1 0.464 acc 0.534 | test F1 0.381 | w_out mean 0.088 | 179s *
+epoch  9 | train F1 0.432 acc 0.453 out_rate 0.023 | STDP-epoch val F1 0.426 acc 0.455 | test F1 0.460 | w_out mean 0.088 | 201s 
+epoch 10 | train F1 0.428 acc 0.497 out_rate 0.023 | STDP-epoch val F1 0.362 acc 0.397 | test F1 0.425 | w_out mean 0.088 | 224s 
+epoch 11 | train F1 0.521 acc 0.553 out_rate 0.025 | STDP-epoch val F1 0.444 acc 0.507 | test F1 0.526 | w_out mean 0.088 | 246s 
+epoch 12 | train F1 0.513 acc 0.547 out_rate 0.025 | STDP-epoch val F1 0.475 acc 0.499 | test F1 0.391 | w_out mean 0.088 | 268s *
+epoch 13 | train F1 0.456 acc 0.490 out_rate 0.024 | STDP-epoch val F1 0.386 acc 0.431 | test F1 0.461 | w_out mean 0.088 | 291s 
+epoch 14 | train F1 0.379 acc 0.433 out_rate 0.025 | STDP-epoch val F1 0.361 acc 0.443 | test F1 0.358 | w_out mean 0.088 | 314s 
+epoch 15 | train F1 0.528 acc 0.580 out_rate 0.025 | STDP-epoch val F1 0.435 acc 0.499 | test F1 0.418 | w_out mean 0.088 | 336s 
+epoch 16 | train F1 0.427 acc 0.477 out_rate 0.025 | STDP-epoch val F1 0.349 acc 0.388 | test F1 0.391 | w_out mean 0.088 | 358s 
+epoch 17 | train F1 0.470 acc 0.517 out_rate 0.024 | STDP-epoch val F1 0.412 acc 0.466 | test F1 0.497 | w_out mean 0.088 | 381s 
+epoch 18 | train F1 0.539 acc 0.590 out_rate 0.024 | STDP-epoch val F1 0.508 acc 0.583 | test F1 0.427 | w_out mean 0.088 | 403s *
+epoch 19 | train F1 0.412 acc 0.473 out_rate 0.024 | STDP-epoch val F1 0.434 acc 0.513 | test F1 0.400 | w_out mean 0.088 | 426s 
+epoch 20 | train F1 0.461 acc 0.513 out_rate 0.024 | STDP-epoch val F1 0.478 acc 0.516 | test F1 0.416 | w_out mean 0.088 | 448s 
+SUMMARY {"best_epoch": 18, "val_f1": 0.5080318779009227, "val_acc": 0.5830903790087464, "test_f1": 0.42733596914286587, "test_acc": 0.5147058823529411, "untrained_val_f1": 0.11148267272854313, "untrained_test_f1": 0.13210129515921235, "chance_f1": 0.125, "selection": "val F1 right after the STDP epoch (before BPTT)", "method": "stdp", "seed": 0, "mean_val_f1_ep2plus": 0.41494102947101014, "std_val_f1_ep2plus": 0.048506107102196286, "mean_test_f1_ep2plus": 0.4194135588438809}
