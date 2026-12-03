@@ -1,0 +1,16 @@
+{
+ "best_epoch": 13,
+ "val_f1": 0.5025796393922247,
+ "val_acc": 0.565597667638484,
+ "test_f1": 0.4039455271040585,
+ "test_acc": 0.4470588235294118,
+ "untrained_val_f1": 0.08950067734841866,
+ "untrained_test_f1": 0.12815969727449658,
+ "chance_f1": 0.125,
+ "selection": "val F1 right after the STDP epoch (before BPTT)",
+ "method": "alt_close",
+ "seed": 0,
+ "mean_val_f1_ep2plus": 0.38629693036701374,
+ "std_val_f1_ep2plus": 0.07113671824968207,
+ "mean_test_f1_ep2plus": 0.36844364618604697
+}

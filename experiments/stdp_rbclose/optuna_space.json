@@ -1,0 +1,115 @@
+{
+  "hidden": {
+    "type": "int",
+    "low": 192,
+    "high": 320,
+    "step": 64
+  },
+  "max-p": {
+    "type": "float",
+    "low": 0.4,
+    "high": 0.6
+  },
+  "gamma": {
+    "type": "float",
+    "low": 0.6,
+    "high": 0.9
+  },
+  "pop": {
+    "type": "int",
+    "low": 7,
+    "high": 10
+  },
+  "fan-in": {
+    "type": "int",
+    "low": 3,
+    "high": 5
+  },
+  "inh": {
+    "type": "float",
+    "low": 0.5,
+    "high": 0.7
+  },
+  "hid-rate": {
+    "type": "float",
+    "low": 0.11,
+    "high": 0.15
+  },
+  "out-rate": {
+    "type": "float",
+    "low": 0.06,
+    "high": 0.1
+  },
+  "lr": {
+    "type": "float",
+    "low": 0.15,
+    "high": 0.7,
+    "log": true
+  },
+  "lr-hidden": {
+    "type": "float",
+    "low": 0.005,
+    "high": 0.012,
+    "log": true
+  },
+  "a-minus": {
+    "type": "categorical",
+    "choices": [
+      -0.75,
+      -1.0
+    ]
+  },
+  "batch-size": {
+    "type": "categorical",
+    "choices": [
+      16,
+      32
+    ]
+  },
+
+  "p-off": {
+    "type": "float",
+    "low": 0.02,
+    "high": 0.30
+  },
+  "p-on": {
+    "type": "float",
+    "low": 0.005,
+    "high": 0.10
+  },
+  "rb-lr": {
+    "type": "float",
+    "low": 0.0001,
+    "high": 0.01,
+    "log": true
+  },
+  "rb-lam": {
+    "type": "float",
+    "low": 0.0001,
+    "high": 0.1,
+    "log": true
+  },
+  "rb-mu": {
+    "type": "float",
+    "low": 0.1,
+    "high": 10.0,
+    "log": true
+  },
+  "rb-slope": {
+    "type": "float",
+    "low": 0.1,
+    "high": 2.0,
+    "log": true
+  },
+  "close-every": {
+    "type": "int",
+    "low": 5,
+    "high": 35,
+    "step": 5
+  },
+  "close-steps": {
+    "type": "int",
+    "low": 1,
+    "high": 10
+  }
+}
