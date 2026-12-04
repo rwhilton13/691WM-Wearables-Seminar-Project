@@ -14,7 +14,7 @@
 # --------------------------------------------------
 # 1. Project configuration
 # --------------------------------------------------
-EXPERIMENT_NAME = "stdp_only"
+EXPERIMENT_NAME="stdp_only"
 
 PROJECT_DIR="/home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project"
 EXPERIMENT_DIR="${PROJECT_DIR}/experiments/${EXPERIMENT_NAME}"
@@ -62,17 +62,17 @@ echo "=========================================="
 # 5. Run Optuna
 # --------------------------------------------------
 # study name updated to v2 on 12/03/26
-python optuna_pamap2.py \
+python pamap2_optuna.py \
     --script pamap2_mstdpet_bindsnet.py \
     --method stdp \
-    --trials 50 \
+    --trials 3 \
     --study-name pamap2-stdp-v2 \
     --storage "sqlite:////${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/${EXPERIMENT_NAME}/optuna.db" \
     --log-dir "${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/${EXPERIMENT_NAME}/logs/v2" \
     --search-space experiments/${EXPERIMENT_NAME}/optuna_space.json \
     -- \
     --epochs 20 \
-    --out-dir "${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/${EXPERIMENT_NAME}/logs/v2"
+    --out-dir "${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/${EXPERIMENT_NAME}/training_runs/v2"
 
 EXIT_CODE=$?
 

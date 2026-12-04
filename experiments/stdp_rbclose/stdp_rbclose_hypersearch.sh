@@ -15,7 +15,7 @@
 # --------------------------------------------------
 # 1. Project configuration
 # --------------------------------------------------
-EXPERIMENT_NAME = "stdp_rbclose"
+EXPERIMENT_NAME="stdp_rbclose"
 
 PROJECT_DIR="/home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project"
 EXPERIMENT_DIR="${PROJECT_DIR}/experiments/${EXPERIMENT_NAME}"
@@ -63,7 +63,7 @@ echo "=========================================="
 # 5. Run Optuna
 # --------------------------------------------------
 
-python optuna_pamap2.py \
+python pamap2_optuna.py \
     --script pamap2_mstdpet_bindsnet.py \
     --method alt_close \
     --trials 50 \
@@ -73,7 +73,7 @@ python optuna_pamap2.py \
     --search-space experiments/${EXPERIMENT_NAME}/optuna_space.json \
     -- \
     --epochs 20 \
-    --out-dir "${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/${EXPERIMENT_NAME}/logs/v1"
+    --out-dir "${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/${EXPERIMENT_NAME}/training_runs/v1"
 
 EXIT_CODE=$?
 
