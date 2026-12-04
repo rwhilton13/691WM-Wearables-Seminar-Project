@@ -9,15 +9,16 @@
 #SBATCH --constraint=sm_75
 
 # Slurm output files
-#SBATCH --output=/home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_rbclose/logs/0-slurm-eval%A.out
-#SBATCH --error=/home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_rbclose/logs/0-slurm-eval%A.err
+#SBATCH --output=/home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_rbclose/logs/v1/0-slurm-eval%A.out
+#SBATCH --error=/home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_rbclose/logs/v1/0-slurm-eval%A.err
 
 # --------------------------------------------------
 # 1. Project configuration
 # --------------------------------------------------
+EXPERIMENT_NAME = "stdp_rbclose"
 
 PROJECT_DIR="/home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project"
-EXPERIMENT_DIR="${PROJECT_DIR}/experiments/stdp_rbclose"
+EXPERIMENT_DIR="${PROJECT_DIR}/experiments/${EXPERIMENT_NAME}"
 
 # --------------------------------------------------
 # 2. Environment setup
@@ -62,16 +63,17 @@ echo "=========================================="
 # 5. Run Optuna
 # --------------------------------------------------
 
-python experiments/stdp_only/optuna_pamap2.py \
+python optuna_pamap2.py \
     --script pamap2_mstdpet_bindsnet.py \
     --method alt_close \
     --trials 50 \
     --study-name pamap2-stdp-rbclose-v1 \
-    --storage "sqlite:////${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_rbclose/optuna.db" \
-    --log-dir "${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_rbclose/logs" \
-    --search-space experiments/stdp_rbclose/optuna_space.json \
+    --storage "sqlite:////${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/${EXPERIMENT_NAME}/optuna.db" \
+    --log-dir "${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/${EXPERIMENT_NAME}/logs/v1" \
+    --search-space experiments/${EXPERIMENT_NAME}/optuna_space.json \
     -- \
-    --epochs 20
+    --epochs 20 \
+    --out-dir "${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/${EXPERIMENT_NAME}/logs/v1"
 
 EXIT_CODE=$?
 

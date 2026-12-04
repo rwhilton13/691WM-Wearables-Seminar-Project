@@ -69,7 +69,6 @@ torch.set_grad_enabled(False)
 
 ROOT = Path(__file__).resolve().parent#.parent
 RAW_DIR = ROOT / "data" / "raw" / "PAMAP2_Dataset" / "Protocol"
-OUT_ROOT = ROOT / "experiments" / "stdp_only" / "training_runs"
 
 # ---------------------------------------------------------------- constants
 FS = 32                                    # Hz after resampling
@@ -743,6 +742,7 @@ def get_args(argv=None):
     g("--bp-mode", choices=["abs", "signed"], default="abs"); g("--gamma", type=float, default=0.7)
     g("--max-p", type=float, default=0.35, help="max per-step spike probability of an input neuron")
     g("--cache-dir", default=str(ROOT / "data" / "cache"))
+    g("--out-dir", default=str(ROOT / "experiments" / "unsorted_runs"))
     # net
     g("--hidden", type=int, default=128); g("--pop", type=int, default=4, help="output neurons per class")
     g("--hidden2", type=int, default=0, help="size of optional 2nd hidden layer (0 = off)"); g("--fan-in2", type=int, default=16)
@@ -819,7 +819,7 @@ def main():
         data = load_all(subs, Path(a.cache_dir))
         xtr = np.concatenate([data[s][0] for s in a.train_subjects]); ytr = np.concatenate([data[s][1] for s in a.train_subjects])
         xva, yva = data[a.val_subject]; xte, yte = data[a.test_subject]
-        out = OUT_ROOT / f"{datetime.now():%Y%m%d_%H%M%S}_{a.tag}"
+        out = a.out_dir / f"{datetime.now():%Y%m%d_%H%M%S}_{a.tag}"
     out.mkdir(parents=True, exist_ok=True)
     (out / "config.json").write_text(json.dumps(vars(a), indent=1))
     print(f"train {xtr.shape} val {xva.shape} test {xte.shape} -> {out}", flush=True)

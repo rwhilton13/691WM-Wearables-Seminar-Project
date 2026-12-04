@@ -1,33 +1,22 @@
-to run AutoML search with optuna, run the below:
-
-python experiments/stdp_only/optuna_pamap2.py \
-    --script pamap2_mstdpet_bindsnet.py \
-    --method stdp \
-    --trials 3 \
-    --study-name pamap2-stdp-v1 \
-    --storage "sqlite:////${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_only/optuna.db" \
-    --log-dir "${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_only/logs" \
-    --search-space experiments/stdp_only/optuna_space.json \
-    -- \
-    --epochs 5
-
+This README is to document the experimental trajectory followed throughout the project.
+A lot of one-off model training occurred at the beginning of the project in order to develop accurate code. Now that I'm confident with this version, 
+I'm running several slurm jobs.
 
 
 On 12/02/26, Ryan ran `sbatch Courses/691WM-Wearables-Seminar-Project/experiments/stdp_only/stdp_only_hypersearch.sh` in a Unity HPC terminal. This shell script uses the hyperparameter search space in `optuna_space.json` and the py script `optun_pamap2.py` to use the Optuna optimizer on the network and learning parameters of the M-STDP-ET SNN implementation. The SNN was trained and evaluated on a human activity recognition (HAR) dataset, PAMAP2. The following command was run, to explore 50 hyperparameter combinations, giving each model 20 epochs to get the best validation f1 score:
-
-python experiments/stdp_only/optuna_pamap2.py \
+```
+python optuna_pamap2.py \
     --script pamap2_mstdpet_bindsnet.py \
     --method stdp \
     --trials 50 \
-    --study-name pamap2-stdp-v1 \
+    --study-name pamap2-stdp-v2 \
     --storage "sqlite:////${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_only/optuna.db" \
-    --log-dir "${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_only/logs" \
+    --log-dir "${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_only/logs/v2" \
     --search-space experiments/stdp_only/optuna_space.json \
     -- \
-    --epochs 20
-
-This search is the first step in a two phase hyperparameter search. Once we find the best parameters, based on the validation set f1 score, we will perform a search on the robustness bptt hyperparameters.
-
+    --epochs 20 \
+    --out-dir "${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_only/training_runs/v2"
+```
 Results from the first hyperparameter search step:
 ```
 Study: pamap2-stdp-v2
@@ -49,14 +38,13 @@ Best parameters: {
 }
 Best trial: 29
 ```
+This search is the first step in a two phase hyperparameter search. Once we find the best parameters, based on the validation set f1 score, we will perform a search on the robustness bptt hyperparameters.
 
 The second step was performed on 12/02/26 by running `sbatch Courses/691WM-Wearables-Seminar-Project/experiments/stdp_rbclose/stdp_rbclose_hypersearch.sh` in a Unity HPC shell terminal.
-
-
 Results from the second hyperparameter search step:
 ```
 Study: pamap2-stdp-rbclose-v1
-Completed trials: 80
+Completed trials: 50
 Best value: 0.5221630590676659
 Best parameters: {
   "hidden": 256,

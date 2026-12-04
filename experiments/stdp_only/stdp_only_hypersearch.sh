@@ -8,15 +8,16 @@
 #SBATCH --time=10:00:00
 
 # Slurm output files
-#SBATCH --output=/home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_only/logs/0-slurm-eval%A.out
-#SBATCH --error=/home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_only/logs/0-slurm-eval%A.err
+#SBATCH --output=/home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_only/logs/v2/0-slurm-eval%A.out
+#SBATCH --error=/home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_only/logs/v2/0-slurm-eval%A.err
 
 # --------------------------------------------------
 # 1. Project configuration
 # --------------------------------------------------
+EXPERIMENT_NAME = "stdp_only"
 
 PROJECT_DIR="/home/rwhilton_umass_edu/Courses/691WM-Wearables-Seminar-Project"
-EXPERIMENT_DIR="${PROJECT_DIR}/experiments/stdp_only"
+EXPERIMENT_DIR="${PROJECT_DIR}/experiments/${EXPERIMENT_NAME}"
 
 # --------------------------------------------------
 # 2. Environment setup
@@ -61,16 +62,17 @@ echo "=========================================="
 # 5. Run Optuna
 # --------------------------------------------------
 # study name updated to v2 on 12/03/26
-python experiments/stdp_only/optuna_pamap2.py \
+python optuna_pamap2.py \
     --script pamap2_mstdpet_bindsnet.py \
     --method stdp \
     --trials 50 \
     --study-name pamap2-stdp-v2 \
-    --storage "sqlite:////${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_only/optuna.db" \
-    --log-dir "${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/stdp_only/logs" \
-    --search-space experiments/stdp_only/optuna_space.json \
+    --storage "sqlite:////${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/${EXPERIMENT_NAME}/optuna.db" \
+    --log-dir "${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/${EXPERIMENT_NAME}/logs/v2" \
+    --search-space experiments/${EXPERIMENT_NAME}/optuna_space.json \
     -- \
-    --epochs 20
+    --epochs 20 \
+    --out-dir "${HOME}/Courses/691WM-Wearables-Seminar-Project/experiments/${EXPERIMENT_NAME}/logs/v2"
 
 EXIT_CODE=$?
 
