@@ -407,7 +407,7 @@ def train_epoch(model: HARNet, rates: np.ndarray, y: np.ndarray, rng, gen, a, ho
             model.tail(B, tail_steps, **tail_rw)
         correct += int(ok.sum()); tot += B; out_rate.append(ys.mean().item())
         preds_all.append(torch.where(abstain, -1, pred).numpy()); ys_all.append(yb.numpy())
-        if hook is not None and (bi + 1) % a.close_every == 0 and (bi + 1) < n_batches:      # close BPTT correction between STDP batches
+        if hook is not None and a.close_every != 0 and (bi + 1) % a.close_every == 0 and (bi + 1) < n_batches:      # close BPTT correction between STDP batches
             print("performing robustness correction via BPTT for batch ", bi+1, "/", n_batches)
             hook()
     sub = rng.choice(n, size=min(n, 300), replace=False)
