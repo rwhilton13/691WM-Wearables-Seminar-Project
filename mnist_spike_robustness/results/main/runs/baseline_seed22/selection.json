@@ -1,0 +1,5 @@
+{
+  "epoch": 5,
+  "criterion": "clean validation macro-F1",
+  "checkpoint": "epoch_05.npz"
+}

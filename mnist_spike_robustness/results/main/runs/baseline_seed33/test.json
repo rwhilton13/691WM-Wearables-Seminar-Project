@@ -1,0 +1,15 @@
+{
+  "condition": "baseline",
+  "seed": 33,
+  "selected_epoch": 7,
+  "checkpoint_sha256": "098322c11f0627ca2e511f925812391fe985d9b834fd65a9610639bf1a5c0fad",
+  "clean_accuracy": 0.78492,
+  "clean_macro_f1": 0.77976342155531,
+  "clean_silent_fraction": 0.0,
+  "noisy_accuracy": 0.12653999999999999,
+  "noisy_macro_f1": 0.048818170816514767,
+  "noisy_silent_fraction": 0.0,
+  "prediction_agreement": 0.14654,
+  "clean_ensemble_accuracy": 0.8013,
+  "noisy_ensemble_accuracy": 0.119
+}

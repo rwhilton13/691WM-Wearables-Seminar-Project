@@ -1,0 +1,83 @@
+{
+  "train_images": 10000,
+  "validation_images": 1000,
+  "epochs": 8,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "conditions": [
+    [
+      "full_k100",
+      100,
+      2.0
+    ],
+    [
+      "robust_only_k100",
+      100,
+      0.0
+    ],
+    [
+      "full_k25",
+      25,
+      2.0
+    ],
+    [
+      "robust_only_k25",
+      25,
+      0.0
+    ],
+    [
+      "robust_only_k50_lr01",
+      50,
+      0.0
+    ]
+  ],
+  "steps": 100,
+  "readout": 30,
+  "robustness_weight": 0.004,
+  "deletion_probability": 0.1,
+  "insertion_probability": 0.02,
+  "monitor_images": 50,
+  "monitor_trials": 3,
+  "evaluation_trials": 3,
+  "test_trials": 5,
+  "selection": "clean validation macro-F1, earliest tie",
+  "bptt_max_steps": 40,
+  "bptt_batch": 8,
+  "learning_rate_mode": "explicit per-condition multiplier",
+  "learning_rate_multipliers": {
+    "full_k100": 1.0,
+    "robust_only_k100": 1.0,
+    "full_k25": 0.5,
+    "robust_only_k25": 0.5,
+    "robust_only_k50_lr01": 0.1
+  },
+  "monitoring_used_for_updates": false,
+  "test_after_worker_training": true,
+  "config": {
+    "width": 256,
+    "fanin": 64,
+    "inhibitory_fraction": 0.0,
+    "local": true,
+    "first_patch": 3,
+    "middle_patch": 2,
+    "first_sum": 16.0,
+    "middle_sum": 8.0,
+    "output_sum": 256.0,
+    "lr": 0.01,
+    "hidden_lr_scale": 0.01,
+    "homeo": 0.001,
+    "hidden_homeo": 0.005,
+    "normalize": true,
+    "max_rate": 100.0,
+    "centered": true,
+    "hold_ms": 0,
+    "eligibility_tau": 5.0,
+    "lr_decay": 0.5,
+    "anneal_activity": false,
+    "population": 5
+  },
+  "source_sha256": "e0cab270398ae49e9017dabb2fa538b9068c1971798439a88c0d236183a8c546"
+}

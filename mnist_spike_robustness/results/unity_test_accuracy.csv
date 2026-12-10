@@ -1,0 +1,11 @@
+experiment,condition,seeds,mean_clean_accuracy_pct,mean_noisy_accuracy_pct
+main,baseline,3,78.43,13.16
+main,full_k50,3,78.75,13.46
+main,robust_only_k50,3,78.83,24.35
+main,full_k5,3,78.64,19.07
+main,robust_only_k5,3,78.89,23.45
+followup,full_k100,3,78.72,15.16
+followup,robust_only_k100,3,78.95,22.48
+followup,full_k25,3,78.36,19.31
+followup,robust_only_k25,3,78.65,24.92
+followup,robust_only_k50_lr01,3,78.56,15.35

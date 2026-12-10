@@ -1,0 +1,15 @@
+{
+  "condition": "robust_only_k5",
+  "seed": 33,
+  "selected_epoch": 3,
+  "checkpoint_sha256": "59732471d7eb2cdb9c5c64745545d7a3741e3f239308b64d87ebde4cb682ca4a",
+  "clean_accuracy": 0.7817000000000001,
+  "clean_macro_f1": 0.7780910064048798,
+  "clean_silent_fraction": 0.0,
+  "noisy_accuracy": 0.25514000000000003,
+  "noisy_macro_f1": 0.22133846574632474,
+  "noisy_silent_fraction": 0.0,
+  "prediction_agreement": 0.26792000000000005,
+  "clean_ensemble_accuracy": 0.8063,
+  "noisy_ensemble_accuracy": 0.3811
+}
